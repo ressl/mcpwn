@@ -1,4 +1,7 @@
 # mcpwn 🦞
+<!-- ressl-badges -->
+[![CI](https://github.com/ressl/mcpwn/actions/workflows/ci.yml/badge.svg)](https://github.com/ressl/mcpwn/actions/workflows/ci.yml)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-support-ffdd00?logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/ressl)
 
 **Security scanner for MCP (Model Context Protocol) servers.**
 
